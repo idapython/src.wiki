@@ -1,4 +1,4 @@
-#summary Downloads
+Downloads
 
 Please download latest build from this Google Drive location:
 
