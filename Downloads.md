@@ -1,5 +1,3 @@
-Downloads
-
-Please download latest build from this Google Drive location:
+Please download latest build from the RELEASE folder:
 
 https://github.com/idapython/src/tree/master/RELEASES
